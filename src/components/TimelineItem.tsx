@@ -47,12 +47,11 @@ export default function TimelineItem({
       `}
       onClick={() => setIsExpanded(!isExpanded)}
     >
-      <div className={`flex items-center gap-2 ${align === 'left' ? 'justify-end' : 'justify-start'} mb-1 md:mb-2`}>
-        {align === 'right' && <div className="w-4 md:w-5 h-px bg-[#0060AE]/40" />}
-        <span className="text-[9px] md:text-[11px] uppercase tracking-[0.2em] text-[#0060AE]/50 font-['Trebuchet_MS']">
+      <div className={`flex items-center gap-1.5 ${align === 'left' ? 'justify-end' : 'justify-start'} mb-1.5 md:mb-2.5`}>
+        <div className="w-1 h-1 md:w-1.5 md:h-1.5 rounded-full bg-[#0060AE]" />
+        <span className="text-[9px] md:text-[11px] uppercase tracking-[0.18em] text-gray-500 font-['Trebuchet_MS']">
           {category}
         </span>
-        {align === 'left' && <div className="w-4 md:w-5 h-px bg-[#0060AE]/40" />}
       </div>
       <h3 className={`text-[#0F2B71] font-bold text-sm sm:text-base md:text-xl mb-0.5 md:mb-2 ${align === 'left' ? 'text-right' : ''} font-['Trebuchet_MS']`}>
         {year}
