@@ -65,6 +65,20 @@ const timelineData = [
     description: 'Marktführer mit 56% Mobilfunkmarktanteil, umfassender 5G-Abdeckung und innovativen digitalen Lösungen. Swisscom treibt weiterhin die digitale Transformation mit Fokus auf Nachhaltigkeit und Innovation voran.',
     icon: 'Users',
     category: 'Erfolg'
+  },
+  {
+    year: '2025',
+    title: 'Fastweb + Vodafone Italia',
+    description: 'Abschluss der Übernahme von Vodafone Italia für rund 8 Milliarden Euro und Fusion mit Fastweb zum neuen Unternehmen "Fastweb + Vodafone." Damit entsteht der zweitgrösste Telekomanbieter Italiens und Swisscom stärkt massiv ihre internationale Position.',
+    icon: 'Globe',
+    category: 'Expansion'
+  },
+  {
+    year: '2026',
+    title: 'KI & Innovation',
+    description: 'Swisscom treibt den Einsatz von künstlicher Intelligenz in der Schweizer Wirtschaft voran und baut die Fastweb + Vodafone Integration in Italien weiter aus. Mit dem Fokus auf nachhaltige Digitalisierung und intelligente Netze gestaltet Swisscom die Zukunft der Telekommunikation.',
+    icon: 'Network',
+    category: 'Innovation'
   }
 ];
 
@@ -73,7 +87,7 @@ function App() {
     <div className="min-h-screen relative z-10 pb-24">
       <div className="max-w-6xl mx-auto py-16 px-4">
         <div className="text-center mb-24">
-          <h1 className="text-4xl font-bold text-[#0F2B71] mb-4 font-['Trebuchet_MS']">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#0F2B71] mb-4 font-['Trebuchet_MS']">
             Die Evolution der Schweizer Telekommunikation
           </h1>
           <p className="text-[#0060AE] text-lg font-['Trebuchet_MS']">
@@ -83,7 +97,7 @@ function App() {
         
         <div className="relative mt-32">
           <TimelineConnector />
-          <div className="space-y-24">
+          <div className="space-y-12 md:space-y-24">
             {timelineData.map((item, index) => (
               <TimelineItem
                 key={item.year}
